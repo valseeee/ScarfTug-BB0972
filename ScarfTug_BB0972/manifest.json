@@ -1,0 +1,3157 @@
+{
+  "task": "ClawHunt 6081 / BB-0972",
+  "project": "ScarfTug_BB0972",
+  "title": "围巾拔河 / Scarf Tug",
+  "edition": "V1.1",
+  "producer": "OnePageFloe",
+  "paths": "UTF-8, relative to ScarfTug_BB0972/. This manifest excludes its own file hash.",
+  "main": "01_project/ScarfTug_BB0972.blend",
+  "master": "07_output/ScarfTug_BB0972_1080p24.mp4",
+  "shotlist": "shotlist.csv",
+  "frames": {
+    "first": 1,
+    "last": 336,
+    "count": 336,
+    "fps": 24,
+    "seconds": 14,
+    "audio_tracks": 0,
+    "naming": "04_render/SHxx/SHxx_####.png",
+    "global_index": true
+  },
+  "scene": {
+    "units": "METRIC",
+    "scale_length": 1.0,
+    "cameras": [
+      [
+        "SH01",
+        1,
+        "SH01_Camera"
+      ],
+      [
+        "SH02",
+        49,
+        "SH02_Camera"
+      ],
+      [
+        "SH03",
+        89,
+        "SH03_Camera"
+      ],
+      [
+        "SH04",
+        141,
+        "SH04_Camera"
+      ],
+      [
+        "SH05",
+        193,
+        "SH05_Camera"
+      ],
+      [
+        "SH06",
+        245,
+        "SH06_Camera"
+      ],
+      [
+        "SH07",
+        293,
+        "SH07_Camera"
+      ]
+    ],
+    "armatures": {
+      "RC_Rig": 60,
+      "HM_Rig": 33,
+      "SC_RIG · 49 pinned sections": 49
+    },
+    "mesh_objects": 827,
+    "materials": 116,
+    "curves": 132
+  },
+  "dependencies": {
+    "authoring": "Blender 4.5.17 LTS",
+    "libraries": [],
+    "external_assets": [],
+    "linked_fonts": [],
+    "caches": [],
+    "plugins": [],
+    "automatic_scripts": false,
+    "render_gpu": "NVIDIA OptiX",
+    "conform": "FFmpeg 9.0.2 / libx264. Straight cuts only. See 05_edit/TIMELINE.txt."
+  },
+  "render": {
+    "engine": "CYCLES",
+    "device": "GPU",
+    "samples_max": 32,
+    "adaptive": true,
+    "noise_threshold": 0.027,
+    "seed": 6081,
+    "bounces": 4,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_use_gpu": true,
+    "output": "//../04_render/SH01/SH01_####",
+    "file_format": "PNG",
+    "depth": "16",
+    "fps": 24,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "compression_percent": 15
+  },
+  "colour": {
+    "display": "sRGB",
+    "transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.35,
+    "gamma": 1.0
+  },
+  "master_probe": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "avg_frame_rate": "24/1",
+    "duration": "14.000000",
+    "nb_read_frames": "336"
+  },
+  "rights": {
+    "R1": {
+      "credit": "OnePageFloe · AI 辅助制作",
+      "participants": [
+        "OnePageFloe / AI-assisted authoring and production"
+      ],
+      "commission": "Client brief via ClawHunt, order 6081",
+      "ownership_and_scope": "RIGHTS_ZH.txt",
+      "third_party_BOM": "BOM.csv",
+      "external_assets": [],
+      "third_party_license_files": [],
+      "agreement": "Applicable order and mutually documented uses. No additional transfer is represented by this inventory."
+    }
+  },
+  "validation": "08_preview/Verification.json",
+  "timeline": [
+    {
+      "shot": "SH01",
+      "frames_inclusive": [
+        1,
+        48
+      ],
+      "camera": "SH01_Camera",
+      "preview": "08_preview/SH01_review.mp4",
+      "action": "露营者整理背包，围巾白穗滑到桌沿外。浣熊在桌下探出头，准备起跳。"
+    },
+    {
+      "shot": "SH02",
+      "frames_inclusive": [
+        49,
+        88
+      ],
+      "camera": "SH02_Camera",
+      "preview": "08_preview/SH02_review.mp4",
+      "action": "浣熊跃上凳脚，叼住滑落的白穗近端，前爪夹紧。人攥住深蓝穗一侧。"
+    },
+    {
+      "shot": "SH03",
+      "frames_inclusive": [
+        89,
+        140
+      ],
+      "camera": "SH03_Camera",
+      "preview": "08_preview/SH03_review.mp4",
+      "action": "浣熊后蹬，布带绷紧。人失去半步平衡，靴尖抵住石头。"
+    },
+    {
+      "shot": "SH04",
+      "frames_inclusive": [
+        141,
+        192
+      ],
+      "camera": "SH04_Camera",
+      "preview": "08_preview/SH04_review.mp4",
+      "action": "人屈膝、收肘，浣熊前爪离开凳脚。中央菱纹向右跨过桌腿。"
+    },
+    {
+      "shot": "SH05",
+      "frames_inclusive": [
+        193,
+        244
+      ],
+      "camera": "SH05_Camera",
+      "preview": "08_preview/SH05_review.mp4",
+      "action": "浣熊用前爪借力，低身拉回。人前扑，菱纹回到桌腿左侧。"
+    },
+    {
+      "shot": "SH06",
+      "frames_inclusive": [
+        245,
+        292
+      ],
+      "camera": "SH06_Camera",
+      "preview": "08_preview/SH06_review.mp4",
+      "action": "浣熊换爪，露营者双手握布，围巾下垂，浣熊坐滑。"
+    },
+    {
+      "shot": "SH07",
+      "frames_inclusive": [
+        293,
+        336
+      ],
+      "camera": "SH07_Camera",
+      "preview": "08_preview/SH07_review.mp4",
+      "action": "双方调步站稳，菱纹回到桌腿中央。浣熊发现脚下压着自己的尾巴，抬脚抽出。"
+    }
+  ],
+  "distribution": "All listed original files are provided directly. Volume labels are for optional split transport only. No separate archives are required.",
+  "volumes": [
+    "BB0972_01_Project.zip",
+    "BB0972_02_SH01.zip",
+    "BB0972_03_SH02.zip",
+    "BB0972_04_SH03.zip",
+    "BB0972_05_SH04.zip",
+    "BB0972_06_SH05.zip",
+    "BB0972_07_SH06.zip",
+    "BB0972_08_SH07.zip",
+    "BB0972_09_Review.zip"
+  ],
+  "inventory_entries": 367,
+  "files": [
+    {
+      "path": "01_project/OPEN_FIRST.txt",
+      "bytes": 1652,
+      "sha256": "6c9f150cb08459beb599213f218eaec1644dc924e8779a06ffc7f416729aa2eb",
+      "volume": "BB0972_01_Project.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "01_project/ScarfTug_BB0972.blend",
+      "bytes": 5484537,
+      "sha256": "5583b27a0fb02a99f44e3127f9bb3acf9cf2cc44bf526852dc916ebeade27bda",
+      "volume": "BB0972_01_Project.zip",
+      "source": "Native geometry, materials, keyframes, rigs, cameras and compositor",
+      "rights": "R1"
+    },
+    {
+      "path": "02_assets/README.txt",
+      "bytes": 258,
+      "sha256": "04c6ba748ce9fb818144d131e23acc0d22a8b932a631c25af1b6a631c85bd062",
+      "volume": "BB0972_01_Project.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "03_cache/README.txt",
+      "bytes": 229,
+      "sha256": "dee61f6c5f6feacd633e5cd1a5bbf2d0170ea3693dd7afe60100307685fa634a",
+      "volume": "BB0972_01_Project.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0001.png",
+      "bytes": 9315901,
+      "sha256": "449bcd24a50dff8e0319b4254a658d2365434cbf64ee36b8cc0c990e185e765d",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0002.png",
+      "bytes": 9316290,
+      "sha256": "ee92f49572a904dd80f8c1cbdc42a4b9591f91002e516c6a57baab7354f3a7fc",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0003.png",
+      "bytes": 9311834,
+      "sha256": "3650605a50d781527da29f3c58e0969f5d3039cd5cf09f0cf76d8bef867fe6bb",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0004.png",
+      "bytes": 9310826,
+      "sha256": "43dd9f9751408e4e7447d4a91cda0df427ac5f20c7a32d876556302d4f962d03",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0005.png",
+      "bytes": 9308084,
+      "sha256": "2fa07616a0e1d41080162c761ec6617f712ae551cae9aab23214e841add15aca",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0006.png",
+      "bytes": 9305064,
+      "sha256": "82e6deceefb4977fccc1838b326b4a9629afb7bdbb72dc4e69426867e058f4de",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0007.png",
+      "bytes": 9303002,
+      "sha256": "898d9038398ec2874630a0609e97cb977df5be91fb851fc9a57cadeb29c35b50",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0008.png",
+      "bytes": 9302211,
+      "sha256": "5961a9a68acc071deba3c2e7e31f0a000870444187439611c11e5a017180f1ec",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0009.png",
+      "bytes": 9301090,
+      "sha256": "0a9712b6533c18cf32a1283353e1af9de0362a8bc64ff47c9ede8e23cf4677c7",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0010.png",
+      "bytes": 9301302,
+      "sha256": "3e2b523b950e6c47a4d336062b3f476db130fdde0a52231cbd0cf2a129a381f1",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0011.png",
+      "bytes": 9302474,
+      "sha256": "9b87dabda01699506814ba00e07621486e3929c69ba0953656a75f6abe8cbb51",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0012.png",
+      "bytes": 9303962,
+      "sha256": "e1fb8378c0c245f7e5a89ecf1d83d130ef2d85cc632f3d65ab67ef9da6b00ac1",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0013.png",
+      "bytes": 9302630,
+      "sha256": "a19e3d83ee91d055aab417fbb1c2b13c05d9e85f49e04e5d3d2aaf947b36954d",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0014.png",
+      "bytes": 9296758,
+      "sha256": "2661671d15c28f64b000163b7143bbf9fc1589f0fa14157a324741794ce58576",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0015.png",
+      "bytes": 9300143,
+      "sha256": "eb49202d9a0750ee109669f877fbb678f730b1da6e79149f09702a840f9d9669",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0016.png",
+      "bytes": 9301156,
+      "sha256": "372086291fd19819943a5ca217642a8919fe66d4c09a157f94ca7e1c30422d66",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0017.png",
+      "bytes": 9298698,
+      "sha256": "24313353413f36e93236b44cd8f24e8b2f0d5d190862d8baf67572f5f78e175f",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0018.png",
+      "bytes": 9307057,
+      "sha256": "ff3e4468f4514ab01661e044ff401b34d93b001b74ac564a55405b724a4aed15",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0019.png",
+      "bytes": 9320005,
+      "sha256": "4e39392d09c291c6cb87846e8bb75f44ffbf38d593f6dc5eac0d33c3f195fd98",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0020.png",
+      "bytes": 9329367,
+      "sha256": "f0535d7ebcaca251799ca1576691fdbf2973185e8dd7d0a044c07baaaf04f5c6",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0021.png",
+      "bytes": 9333151,
+      "sha256": "7620e483e31763579a8688a27353b170e68f86e2eeadded817cf5f83492456ee",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0022.png",
+      "bytes": 9341829,
+      "sha256": "85e94278f5466c7431a19aa5b62f0efc3533ba16030a4de160193f4fd0f38259",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0023.png",
+      "bytes": 9354228,
+      "sha256": "f4e51d692ed1b6187b2bda264d36ddbc8604b6dfff57d59416a93c0efb725e49",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0024.png",
+      "bytes": 9365696,
+      "sha256": "a58650bf47fc7a189977c253cc28b214779ed4254067825a15dd9f75d3a0e35e",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0025.png",
+      "bytes": 9375927,
+      "sha256": "e8c4fd14e122576e39506556b3929dc619d7e06eafa37b5f84d5f7fac0c05bce",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0026.png",
+      "bytes": 9386511,
+      "sha256": "df5e3a54ea02c46fe5d770b08902b25a82cbd4ba345f41732c21e5de003e8fef",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0027.png",
+      "bytes": 9393171,
+      "sha256": "86fc816b9c6fc30268bf32628acd52b83fdb98209d7a5ee14a438817be182f7d",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0028.png",
+      "bytes": 9383440,
+      "sha256": "093b2ed42c959f587be497c5e36f594b7d9a1177d7754c8addbf91f70b126da4",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0029.png",
+      "bytes": 9379873,
+      "sha256": "14f35700f8164adedb8d65d068bffd8e2a6f5bb13d7c45e77ab65c70998629d7",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0030.png",
+      "bytes": 9381594,
+      "sha256": "c2658d2048c8c75043a45460acfe11aeac94e5177e7df613542cbe9bfc64f70c",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0031.png",
+      "bytes": 9375052,
+      "sha256": "c11b200a18d4a7f9eebe1fa03909505bb18decdeae5d940b2516dbfb2471c5a8",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0032.png",
+      "bytes": 9366167,
+      "sha256": "fb0f4c3308f2854eb2cb1cf7da8b52c619013242db4aea8344b18741a99c18ed",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0033.png",
+      "bytes": 9350785,
+      "sha256": "451cc015c24f53f4b8acd9abd1e7d0f6be57108abd1b18f47d3b12a70e907e1a",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0034.png",
+      "bytes": 9334340,
+      "sha256": "07fa7b7e19cc75f7ebffc297a658f49412d8c154d6835a82e36f1acc7f5872ec",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0035.png",
+      "bytes": 9318953,
+      "sha256": "e5c7f02bdccaac53524d12d64bfcc1582f4496c7ff9d7e93feb0ca73a9684071",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0036.png",
+      "bytes": 9291478,
+      "sha256": "69370f5fefdd3c76955c0c494b3b7069ee6ed93ac83550c68870e63ada533ff2",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0037.png",
+      "bytes": 9258181,
+      "sha256": "73d1758cd21777c16a7cb3c558cbf125b09436cc672810d082b65f6121726a36",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0038.png",
+      "bytes": 9220786,
+      "sha256": "2812a2bb69b153f0cc1afa3e304355137650ab7b4c62398343ff1e1dc016e6ee",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0039.png",
+      "bytes": 9174109,
+      "sha256": "a9781ebc4c86d3127eafa63c61edb24aea7fa8d81c0ecfef6fa91ab435ac87ab",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0040.png",
+      "bytes": 9136799,
+      "sha256": "adc8dfbbb036964e27fb4b7c519739900afa4bc91ac2ab1aa36057030a23ec0f",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0041.png",
+      "bytes": 9096210,
+      "sha256": "1c03f310ca77a9ebbb385f5d5b70bfd189bc85c5461121cb4ef5c5fd76e912bb",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0042.png",
+      "bytes": 9051138,
+      "sha256": "008c3f4c07bfa546664693852b4c7239a8112a0459d612e77b2198ac14d0934b",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0043.png",
+      "bytes": 9017464,
+      "sha256": "e4d9f8c0aa41c1462124f5ac112435b2bedf34137eafaacf8700cd430463d93d",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0044.png",
+      "bytes": 9005726,
+      "sha256": "812f2d3f8850a728244b12c6b6968fc9d0cb87ededd54dba3ff831b60fea35ef",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0045.png",
+      "bytes": 8976675,
+      "sha256": "41ac4b7bbc960eb2f10bf04be817060d055ff88ccd76c444b67baaba34983765",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0046.png",
+      "bytes": 8965274,
+      "sha256": "4a8315383d551a1a034f9b8feaf60a096413e6ba972ed6353776581d6e61e20a",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0047.png",
+      "bytes": 8951780,
+      "sha256": "39a7dcbfc30710da76072af009aa9db9571ba168b53f08fbe98df9737a74d528",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH01/SH01_0048.png",
+      "bytes": 8942479,
+      "sha256": "3df28048125419d2c7f29df301f83f8e066772cbdcf4c2f9ea01ed84f11be60f",
+      "volume": "BB0972_02_SH01.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0049.png",
+      "bytes": 9157960,
+      "sha256": "c3fd71bf47d7d6f80230ba65d83184450f2e68e6a3daa856152e35c4e519d52c",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0050.png",
+      "bytes": 9156452,
+      "sha256": "9fc3c95a2306bfe41f3db9f3e14a99b2c0b51430592cd7b7492d30538187f571",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0051.png",
+      "bytes": 9153376,
+      "sha256": "fdcf8decc118a49b919a1065f0d16dbb81e5e25d1394762396d10633f5d50f4f",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0052.png",
+      "bytes": 9155812,
+      "sha256": "0dafe4c22ee19b8b66c3ac06085ae9e272dc6aadafcfff9ef72cdca3c5014add",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0053.png",
+      "bytes": 9162946,
+      "sha256": "0ca4f6aa649eac0edd55b64563216dc16141e37fe8486caab9c6f3354506dd28",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0054.png",
+      "bytes": 9165237,
+      "sha256": "ca6176fc5e9002c89ebdf9ea21585c9b622f0ae8a5382b1569f53e739b4aed3f",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0055.png",
+      "bytes": 9164305,
+      "sha256": "fac800e48b50880370350107f7cd4d8c0b181ccc9c025a4d272fe1d0ffa3c45f",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0056.png",
+      "bytes": 9165617,
+      "sha256": "70311f115b71d3d3255288b0b828dcb04642ba6dde240125b1785773049f7663",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0057.png",
+      "bytes": 9176933,
+      "sha256": "1ecf0c73bc021415e3a8c4f8890af02b77aafed7e546bf358cb66fcf137df3d8",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0058.png",
+      "bytes": 9193564,
+      "sha256": "d3808fa67e5b1505b4ac8d9478f166042695950ca7ed2493f68c146001aa9066",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0059.png",
+      "bytes": 9219960,
+      "sha256": "b4df17b751e8b2901716adaa2683cb0182242030ae7f5908ca0a1efc0216eb62",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0060.png",
+      "bytes": 9248866,
+      "sha256": "5bafd58f3196af84840c101a2c5c9bce8aff7feb36908e37a73ed20b9119f455",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0061.png",
+      "bytes": 9263453,
+      "sha256": "3a53ea93aece98c467a87b703982431d798a15f9910a98ef2bc1c7d363831bbb",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0062.png",
+      "bytes": 9269725,
+      "sha256": "105d00dc173b89a05b76c737ec11e7019ca9f1fc6b4c1b2ee96a8b034cf04d9d",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0063.png",
+      "bytes": 9280984,
+      "sha256": "ba6bb7b13cef36a8b3d7781443234f76a25d41ce501aaa47eb1070b16d9ccd4b",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0064.png",
+      "bytes": 9292604,
+      "sha256": "12bf5876ec4e90256030be82f88b4ba52b6f65313a492762d08e241010b7ca94",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0065.png",
+      "bytes": 9301415,
+      "sha256": "ad629d7909a0e736d0045a68537b050ce97cb94dd52a439d3f0196f927ec8795",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0066.png",
+      "bytes": 9301320,
+      "sha256": "37f3f85410d4cd2a80fb4647ef40c10d12e034edfb8fd4df76e4734b3fe84807",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0067.png",
+      "bytes": 9288091,
+      "sha256": "83094721136c52c12680f9e7ecc2073bddf64bed2dd639ca65614bd84726ffb8",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0068.png",
+      "bytes": 9273079,
+      "sha256": "1ab136cbdf037c67ffe4cdc8fd89889e97ec5f7d99608ab005e42fe835db3bea",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0069.png",
+      "bytes": 9271378,
+      "sha256": "153d2568eb0f27b06aef59c349685148e48c13859d78fa95c81036ee554f8019",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0070.png",
+      "bytes": 9270963,
+      "sha256": "b01a7c6cbb3d8e4c0eacc88f5481a19c9c7ad698218e2e32da2320e3a8d2393b",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0071.png",
+      "bytes": 9267533,
+      "sha256": "43772b4319d65bc03fd8ac3d738cb15cde425dfe8fec738d0695af7c68f7a9eb",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0072.png",
+      "bytes": 9254220,
+      "sha256": "38cfb88b4f08ff8b9a123957af20266428616a482d2aa3f7032842b0bb88b8f6",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0073.png",
+      "bytes": 9255051,
+      "sha256": "fb02239c04ca83928c106e7e41f7fa468bca2d829975325817884497e0e51ddb",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0074.png",
+      "bytes": 9259373,
+      "sha256": "3d243aaa7892725405e861317b143040437ef1a79b1b552380778295f4c8284b",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0075.png",
+      "bytes": 9281769,
+      "sha256": "ef8b0e7da17e54106a84774925e313f2d7ae5c34b5b9967367cf40842a868ce1",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0076.png",
+      "bytes": 9293744,
+      "sha256": "7abb49f287be7149183f7f04f8c4142c6b5098a5cd136d2fded02e7ebc83a59c",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0077.png",
+      "bytes": 9318187,
+      "sha256": "ea6a9a1d564af9ab2c99f276f3e4b24bb63fbae4c16a05c79ab9537010601e3e",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0078.png",
+      "bytes": 9342730,
+      "sha256": "df50a4f2aadea5e77e28ba66538166613dfd146db2be365bf91bf4fded9618a4",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0079.png",
+      "bytes": 9357916,
+      "sha256": "09a08923af773ea35cbe04db18864e7423b3b1848e647ded32d62d8c8b31fdae",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0080.png",
+      "bytes": 9377158,
+      "sha256": "acbc917e4abceb399c78e8bea6c046f987ca1c8d419319bc873c54672d394323",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0081.png",
+      "bytes": 9383573,
+      "sha256": "a1e661e5b1ad4df74ac94c8f0c0636960b8062f913fe5e8409836c293654f8a1",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0082.png",
+      "bytes": 9394304,
+      "sha256": "e566c52620a9eeb4d9072954e305a06a5db8111054c8932b471e792743393ac7",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0083.png",
+      "bytes": 9408323,
+      "sha256": "c54306a02caa343b8521fdf09519ac919271392afafc00358eea9a1e2b2476e9",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0084.png",
+      "bytes": 9427610,
+      "sha256": "60b22707f47096c10754a5ec6ae3efb0a8e845bdf727aa322ddfd70965eee1f3",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0085.png",
+      "bytes": 9432481,
+      "sha256": "a7dd6db7047eac5f86cfba6207685706de67befff8f8d8f462f885ae2f2e25b7",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0086.png",
+      "bytes": 9447162,
+      "sha256": "fc3f6562eac276984fff86abb67b42a387cec37c00526edcd94fd3735ea73eee",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0087.png",
+      "bytes": 9450418,
+      "sha256": "299d426e5986f417de3c4e681451aee1472a0de18b12e4c18684289d32db2657",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH02/SH02_0088.png",
+      "bytes": 9452331,
+      "sha256": "b6a37f2af6d5128239c54c1815540b4acaeee1d98156342a2499ff5cda7828bb",
+      "volume": "BB0972_03_SH02.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0089.png",
+      "bytes": 9240085,
+      "sha256": "6fcc6aa52a261d695f1d739ff732c0135f1ba3e186335dad50b6c8c24d4e223a",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0090.png",
+      "bytes": 9239119,
+      "sha256": "12d6dfd6e129f7d34cef4c2e1bdf3210f139904d3b01937ccafdabab15636fc9",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0091.png",
+      "bytes": 9241821,
+      "sha256": "b11e6ea824b9c110335458d5c1d07d5a1bc6b0f4af27fd481f5edc0354db2e0a",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0092.png",
+      "bytes": 9244604,
+      "sha256": "99bff7aede64cb2836e85a2d72ee61ef104f121c340baa6b8a14aeaaaafc10dc",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0093.png",
+      "bytes": 9244430,
+      "sha256": "8b658afb91a0f3f1e70c568d3726c771ff81ba1bd32bc5d7b89786a38f6aeba8",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0094.png",
+      "bytes": 9245498,
+      "sha256": "ffb28c156ed604aa1b5efd904db3f549be0dbcabd4a0159193978c7fe4089d52",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0095.png",
+      "bytes": 9246613,
+      "sha256": "dc6fbe1716e9dc018bcc8a28fa6051cddc515c8a691a7d3f0d5480f04e692452",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0096.png",
+      "bytes": 9247473,
+      "sha256": "8be78b3b60751324c0432dc4bc2394743e9978521b8bc0dbee6b777b21dc4445",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0097.png",
+      "bytes": 9247341,
+      "sha256": "5737c8b8e5a329e4c9f212e7513dcc500f39b477d4a69c3d8b2116727f834dda",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0098.png",
+      "bytes": 9247960,
+      "sha256": "5252310801ff47767975f054d8be9f8bcd845ca6a96093c65f979a2624f79487",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0099.png",
+      "bytes": 9246910,
+      "sha256": "931efac38975ac8825cdeb0bd6b5b9fd3e544800b00e50932d1ae90f5da79175",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0100.png",
+      "bytes": 9250259,
+      "sha256": "3a85689bf595c7b145b7c1feb0eca911e9cbd36a3047a4a051aa1c531531ce69",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0101.png",
+      "bytes": 9250689,
+      "sha256": "3fda7f0c8dfb3df18b22631ca7bfb4352412cc70c51af3ceab87efc1f915b173",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0102.png",
+      "bytes": 9254637,
+      "sha256": "bf21f63aaf180fb29d2350da2ff0975f7593a37e1eaf81d17f4b5103883cc240",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0103.png",
+      "bytes": 9257223,
+      "sha256": "139026cadf505811b97e3569d50d89a98e31be6ea57aaedda6fe35cd4f7c1447",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0104.png",
+      "bytes": 9259443,
+      "sha256": "bcaa7f765db014ced66a128c38f61b031a76458677100e08b6c31f1f4d22abf9",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0105.png",
+      "bytes": 9262297,
+      "sha256": "47d491af9adb09f2bba99701b1ad78efd2487770e8ddaba0adf3d03de18671f1",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0106.png",
+      "bytes": 9264111,
+      "sha256": "4b715de04cd8518981a755faa14d31086627e9075dc5986013154580940daa58",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0107.png",
+      "bytes": 9267974,
+      "sha256": "3094a11d2ace549be17792d0711ef156c3d2c8cb446b53f1798013b04ba8c965",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0108.png",
+      "bytes": 9273454,
+      "sha256": "e909353d9cd2e2ce33e50fdf9477de38e298856e4d3cd852c45e5c1a870e4bb3",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0109.png",
+      "bytes": 9273218,
+      "sha256": "73f8424d8290e253670f332f4385c29405d49b1343a5044298a341d846f366d9",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0110.png",
+      "bytes": 9273466,
+      "sha256": "f276bbda1e628cffd19630c54d36c3959b46e0d3c35ae5c680a244b02b38d4a9",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0111.png",
+      "bytes": 9275003,
+      "sha256": "9d112976c39096cfa1a5fbc575eaaf2522237b770cd9c70dffc38c4f9d9595d5",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0112.png",
+      "bytes": 9274398,
+      "sha256": "2556113fc30599f45446b5f40d44ca97ec9dd5f336a7d7098a9070aa716bc068",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0113.png",
+      "bytes": 9273381,
+      "sha256": "3ded7fb99074e3d6cba49ca1f021bcc2ccc1dd659d69ad7d4c009f522113dd2f",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0114.png",
+      "bytes": 9272943,
+      "sha256": "e386a95048a6f4c7587e66d94c39ff67645cc333836e4df97db8d91d8f7d4d46",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0115.png",
+      "bytes": 9273257,
+      "sha256": "85830157e6236669fbf9e359acd802c8afd8de78fd049f88f65352baf8e96cc5",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0116.png",
+      "bytes": 9272198,
+      "sha256": "6a4fc39f5d94b0f81f1aa36b2b4360f85b3adeb655e28bb26cd13ad6f1ae2363",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0117.png",
+      "bytes": 9269650,
+      "sha256": "5ee05698f6095f9a78ffaf0af14b9361ba06c8688484af9e25bb419c771b67fa",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0118.png",
+      "bytes": 9267062,
+      "sha256": "6cf419d91aed0c750b54c710304b6a2dc43fd1bce308619df9ac64461dd70c50",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0119.png",
+      "bytes": 9264273,
+      "sha256": "10fcc62d728c76cc0c9496de12bb55bb24f45987798f6e0ec871ba80579fe3ea",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0120.png",
+      "bytes": 9261493,
+      "sha256": "adac634637728af83207d696516c6b3ade95cdcf9b47e69040752d9ca21cd80f",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0121.png",
+      "bytes": 9260441,
+      "sha256": "56e480016d6a31d0bee374eeb1bbefa38ebe58cfec38cdf13479076479f5f0d0",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0122.png",
+      "bytes": 9257099,
+      "sha256": "dbc40ee85e44167a19c8a17609a0f5774cdb7f87e7a54270f012dab88cb6f156",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0123.png",
+      "bytes": 9257518,
+      "sha256": "99e9edec828088faab1e9719103313fb1ccced7ff42243be36b40b9deefb96cf",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0124.png",
+      "bytes": 9256597,
+      "sha256": "f904293720204783a517e3cb110bf265b42f282e5ba36c02a8df448a89f3d72f",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0125.png",
+      "bytes": 9257619,
+      "sha256": "bc2ccc4159939460812d90c66438a27fcae8840f32ebfe9154c2df84398a2be1",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0126.png",
+      "bytes": 9252929,
+      "sha256": "4fc723a68b6c832b4a3d15ff6f75597e34a74314244b8bc22c7e6592034734e9",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0127.png",
+      "bytes": 9254450,
+      "sha256": "4ceffa1a1815b1f25091d01635fe82d42fd938e17957d222d8da2208d97bfb10",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0128.png",
+      "bytes": 9256076,
+      "sha256": "9fe0538bcea5a58d703fb9bd47af0960875a35ab44b8899e4d3a1fbe83e8530a",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0129.png",
+      "bytes": 9256229,
+      "sha256": "3f94184b3eada326d8249b0dbeff917992b50416f1f3fa46af44b274fa9a1526",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0130.png",
+      "bytes": 9261714,
+      "sha256": "e180c93dc873e52962d04ab3d72e149b63ac0276927276bf11fe0fe1dd009833",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0131.png",
+      "bytes": 9263972,
+      "sha256": "f830a0ec1ff61e4188173f8c2f09b5ec3c41f0b315f8e68441bac6997d53895d",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0132.png",
+      "bytes": 9265340,
+      "sha256": "ffea7856d41d513de65593fefaba6351c947298e95b5e52dabb2e3615dd470a3",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0133.png",
+      "bytes": 9266899,
+      "sha256": "0d6d410e7d80eea8bacd6a0854f413142aa0a3bc9a5806a840235290c958fde6",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0134.png",
+      "bytes": 9268128,
+      "sha256": "05567103ab59ec9c4f6081e1f1877d7b8a210dda2cdfd6f28e14c40d175b3a9f",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0135.png",
+      "bytes": 9269467,
+      "sha256": "0efedb49683ba062bf50dd67f2cf3e58b6c0bf9f628fdaad1b700d00f8a22b97",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0136.png",
+      "bytes": 9265901,
+      "sha256": "b09822ce72f9e1ca2d2d15fcb1405dce445b80553e46eded577a7c6ba62b718a",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0137.png",
+      "bytes": 9263134,
+      "sha256": "c78c457041da7b17b0fe97b8be66f9179d24671ee41295c66eabea5af57986fd",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0138.png",
+      "bytes": 9261809,
+      "sha256": "bdebb1012d228e34b326495919b35c695722ddc3343af2c2bc0bdb38498177c8",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0139.png",
+      "bytes": 9259500,
+      "sha256": "5db71d6917a78b53f2cd02ae29b6ef76ae589ab41c69361d2ad64f731e780942",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH03/SH03_0140.png",
+      "bytes": 9253623,
+      "sha256": "75635bb7935144bb692a9581dca30f0b9860a2222f757e2cdb905aacad5e63f9",
+      "volume": "BB0972_04_SH03.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0141.png",
+      "bytes": 9195698,
+      "sha256": "025a7376a40ac622eceb9562f30e6417ae38d1ec316e34e85d3d250d1af7ee0b",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0142.png",
+      "bytes": 9190504,
+      "sha256": "5c22eb15b98bc02aa15ebe2008dfbcce223656c6d2a67cca6ce9b7e364ff5843",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0143.png",
+      "bytes": 9188310,
+      "sha256": "36726723e904a0ce29178f8a7a2afed46120dcf37c5ec03e70df4d365d0eea78",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0144.png",
+      "bytes": 9188656,
+      "sha256": "58a1b44e18a7a78a3e26690651efb46c4e951b69e3c5eb070e6f4a8000a4fafe",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0145.png",
+      "bytes": 9184642,
+      "sha256": "8050af78173dad00496045d1bed7a0b15a782558d0e35e350700674b6e2f137d",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0146.png",
+      "bytes": 9184354,
+      "sha256": "11e8d49f6dfc4a5f9a450022e2a0a62b279d18bcf85e8df4f7400862b48196b5",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0147.png",
+      "bytes": 9183640,
+      "sha256": "37604afbe790a7e841d48ac1b74d55a6cde7b0138adb99fbaf070122c53785d5",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0148.png",
+      "bytes": 9183738,
+      "sha256": "c35d5b40a50dc515d6712f177829b2d94bf5f95d49cd2d05e7dc0d01d255a8cd",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0149.png",
+      "bytes": 9180840,
+      "sha256": "083172022070a95ce65aed5bd31bc23d66ab58462332ae036a68bd08c36bc876",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0150.png",
+      "bytes": 9183411,
+      "sha256": "7ae46bd316b0c6dea031be7f2e6e372e39df2b1315fb9e0ab6eb33d9649305b4",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0151.png",
+      "bytes": 9183105,
+      "sha256": "31b0260b1a0e74b27fb24699f3229f70b2fac0cfd7077066ff6164431d49de7f",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0152.png",
+      "bytes": 9177063,
+      "sha256": "a756aa1095c04af217439f0a8b2e080cfe372377c1b7b1241029fd7ba7f1abb3",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0153.png",
+      "bytes": 9179257,
+      "sha256": "880ebaf7e50dc5dc7f1f0962abf8226e0c906ed7da58bae4acac9df4314c8d44",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0154.png",
+      "bytes": 9176880,
+      "sha256": "13c5bf3f4fc361b6fcfa396275c47b24b8d56169487af93ef2995ca9d82402a4",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0155.png",
+      "bytes": 9176943,
+      "sha256": "7b9dc56a70e71a49ed79b1807afd2aeeb81af4cbf3ab45323f527719b0e71ef2",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0156.png",
+      "bytes": 9177413,
+      "sha256": "fdf5a52f8dc8315da9ad5a490c4dfd3d4c644d3323d83a154f56901843896f34",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0157.png",
+      "bytes": 9177205,
+      "sha256": "917d2b08424623263892848cc8dc002a1a07abcf7da0dca0fab23651af8b1584",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0158.png",
+      "bytes": 9181451,
+      "sha256": "c8568cd4c6b17f14a2dec230edcf12c3029f3985e78291adbd503ad2cb8d0835",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0159.png",
+      "bytes": 9187545,
+      "sha256": "9e875a50eb00b55bce16249768f9787d3873483c1142354436027d744f474493",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0160.png",
+      "bytes": 9189434,
+      "sha256": "13b9e4334b28ac8670b22446200a9985a0294ae399df8fabe17245f9c28edb60",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0161.png",
+      "bytes": 9192915,
+      "sha256": "05bb1d41178330ec20bb6bbb6b2541fc15a17f0970be06d9235bb53749fc1f7e",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0162.png",
+      "bytes": 9195540,
+      "sha256": "5504d7a0a09134903c489c65b8c12b7e937fa406b68cf29b9623519816d461a8",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0163.png",
+      "bytes": 9194937,
+      "sha256": "6bdc5d0b8454dc22dd1814fe66fb2c62196c5a14091067131ca7f42fe841c84e",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0164.png",
+      "bytes": 9195451,
+      "sha256": "781038353081f280d79eb221cef69da1afce5398a20e05c36867c8d692e9bd51",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0165.png",
+      "bytes": 9197402,
+      "sha256": "f2baef7ea36c30ed808f434a1b433b7c33c6252d75536ab21694c811ee594e6b",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0166.png",
+      "bytes": 9195161,
+      "sha256": "d17c66ecdc18eaa88b0d8ffc93435f60de05fb68b500b65be6919fc094849118",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0167.png",
+      "bytes": 9199536,
+      "sha256": "1a44c87b7ba200cccbcf0c8bab85a0b7bc04ad46bf9d0683544395565984b7bf",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0168.png",
+      "bytes": 9198586,
+      "sha256": "1e5940a821c3df4fab4718e98c2f24d20ba8c5ae8769ae75a59f4a43b9bf6c49",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0169.png",
+      "bytes": 9197483,
+      "sha256": "e3514223fe62f410522f3cafeb837d869466d39944dd16577bf2d4509629ea52",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0170.png",
+      "bytes": 9198293,
+      "sha256": "938e3dcd7cffa3a541d98cd0870ef8d7887b13392c93f214979d09d439a3c5e0",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0171.png",
+      "bytes": 9201161,
+      "sha256": "fce7889a0ff321aca206de47ad23db36a70b4c10bea8116cefdfc94dcf39b273",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0172.png",
+      "bytes": 9200708,
+      "sha256": "9463c2f6541320388135d33a5ba5a9c71be0d354368f2016bddf2c930208f323",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0173.png",
+      "bytes": 9205588,
+      "sha256": "af6cc759d060d9ab432e2379d4d517b4b78d1d7e72aff3624a51210b5a6b8d15",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0174.png",
+      "bytes": 9209679,
+      "sha256": "5c1bb3a8983eeddfd0341fb4dde4d6eac84ea657da79c5e24e1111316dc64686",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0175.png",
+      "bytes": 9216603,
+      "sha256": "99b344744b47609d18ac43be2903fd4fa0bd30e1a5a68beed4efe204cc27fc13",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0176.png",
+      "bytes": 9225685,
+      "sha256": "bb8dc6c5eadfad8abf732adf98f3e19d4fa4ff3b742c2ad4e38f10b221f0b29b",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0177.png",
+      "bytes": 9230822,
+      "sha256": "6afadf3e1cbf646fa5f89c4fec2f8bdafb2630e896fa68aac728f86146c9573f",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0178.png",
+      "bytes": 9235699,
+      "sha256": "2ff3b6c85c182ed2997b22cf60991e126093e77890204e430e45a899eb274e21",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0179.png",
+      "bytes": 9239823,
+      "sha256": "5d7769dc6f9fac9f447a78b25d3489f689014d203490852e8c8ae10fa513e134",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0180.png",
+      "bytes": 9250864,
+      "sha256": "048bdfc0d2a2ed666ea2d02fbdf9856276d2ec3a6622337d4de96321bd619fa3",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0181.png",
+      "bytes": 9253171,
+      "sha256": "f3ebdb1611d007b376a2cfaafd45fcb644f36281a055a905ea1a3a390a7b8c85",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0182.png",
+      "bytes": 9259547,
+      "sha256": "f41fd6d050d584d044d7814303918b4b711ec0145f5afc19f316351759b2f698",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0183.png",
+      "bytes": 9262943,
+      "sha256": "954cf68d3035c3ee88d1ff4f390079643ca26bbc9008d81af4e82c53ce885656",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0184.png",
+      "bytes": 9264854,
+      "sha256": "17145c0cdeb74f88c17b40b5b29a54bca1b61d7b68b91fd2ba2cf953567b0287",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0185.png",
+      "bytes": 9266982,
+      "sha256": "339c18910d585982568a757c6163b5cd1956468c9d0a080e8e9ae875ed39e98d",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0186.png",
+      "bytes": 9269292,
+      "sha256": "369067652daca67c9a1f1175fcd21a0d875e929df134975a5355d25e0ff7931d",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0187.png",
+      "bytes": 9269567,
+      "sha256": "4c124e0a3a53191c7a918934d40b1d339f0dd5a688a7867d27e65a25721dc031",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0188.png",
+      "bytes": 9267706,
+      "sha256": "143bf9a72321cec8eaefd2a442d3452ac8d2c2cc88dac8fc48a4de292ce89206",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0189.png",
+      "bytes": 9267596,
+      "sha256": "fe47b9d5c20583e7698bef3c876417cce32e80f9f6017ca9969502a89fc28bd8",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0190.png",
+      "bytes": 9261201,
+      "sha256": "989fa8e956ee1da1abe2aefb4ecdb33f401944294301f6fda83b9edb55d07740",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0191.png",
+      "bytes": 9258519,
+      "sha256": "767d96faf7a39c8b6c9c2fdf6acfd6bbf901c2a10172fff3d14d1e762dacd976",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH04/SH04_0192.png",
+      "bytes": 9255439,
+      "sha256": "975413838b7bb218aefc81f340052cd0a8b22d781574e266e03875ece75cf29f",
+      "volume": "BB0972_05_SH04.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0193.png",
+      "bytes": 9332340,
+      "sha256": "6f014999f0e9b69a01b1b58c8ac97fd3d3cc64f07d872136f41498470817211c",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0194.png",
+      "bytes": 9328113,
+      "sha256": "19adcc4cc355f6fbf2a4b692c5ab8f18468d59c309ba76bd2e7bea934fa83114",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0195.png",
+      "bytes": 9327347,
+      "sha256": "39562829a81e81326e7967a330a6cbf173933d2b896aedfcd72bca7676d23853",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0196.png",
+      "bytes": 9325539,
+      "sha256": "4ff52d8980f6ce8f5de27816c012555d443b57acfbff3ed56c0b392530d2790c",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0197.png",
+      "bytes": 9327530,
+      "sha256": "3b5cfcce986066031af2fd4ebca32e14e4bd90afc815734c9f7158181a3041ad",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0198.png",
+      "bytes": 9323829,
+      "sha256": "eca1b60736b026ea44ad4dee2ceb2c1a7a9c9938b7d9931fccfe16621e8b78c3",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0199.png",
+      "bytes": 9319498,
+      "sha256": "52dbf722adee7b766127c0f9a8599e1f16e22d90aa1a90e6958a73c4d836b1de",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0200.png",
+      "bytes": 9318534,
+      "sha256": "1e0155d2e8534857b024fe2c504929b8cd21abb0866afe97f8d5a8f931611f14",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0201.png",
+      "bytes": 9319233,
+      "sha256": "568008d864e5a47e243c72729637ae1cce7e3f535242b2d248b4c9f8e90e2610",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0202.png",
+      "bytes": 9319200,
+      "sha256": "29ff01237ba2010a39092c4ca72375d60acdafee46fe5683d7183d6acb5417c7",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0203.png",
+      "bytes": 9321700,
+      "sha256": "537a1d7ba2624800520f1592cc2c75fb413b6385005d62561874153be3ceb007",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0204.png",
+      "bytes": 9319322,
+      "sha256": "86309c03c8282db41200bfd7d1fc6c88ef22bf291991e116ef55a9c41c851b58",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0205.png",
+      "bytes": 9320140,
+      "sha256": "2a1754b1c197ca30d72ba46f5ae85e37bf838c7c7e2c0472a067b214e442b64c",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0206.png",
+      "bytes": 9320054,
+      "sha256": "f37c7a4f537605df8f35e905259e6ed1636e50ed112806e77303a533f3346a6e",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0207.png",
+      "bytes": 9323490,
+      "sha256": "1c180e73ab69521f0f16999133455385eb7503b36f11bed6584bf93aa59a1965",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0208.png",
+      "bytes": 9318313,
+      "sha256": "e2e28994d638e0f0dc9d5b9c8863a9463ee32788ec0c02c3eb43c58941a7177e",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0209.png",
+      "bytes": 9315221,
+      "sha256": "fd1b5798bc67eda47ad9478088294e71c3307e6f7f23fbf62320836face50641",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0210.png",
+      "bytes": 9320183,
+      "sha256": "77d58cd0d299dcb6a856f5184e624f89f21817ae28bbe36c6faa3c9909f827c8",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0211.png",
+      "bytes": 9317456,
+      "sha256": "b65f2231e4287eade85ff40edeeacff9637945a4a2cc279773f882d2006ba499",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0212.png",
+      "bytes": 9319172,
+      "sha256": "b047bfdd3bba1bb592ce953b46bc71792b2f5f3cadf5c638641a4eeb8df40f26",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0213.png",
+      "bytes": 9314513,
+      "sha256": "32e1d0c71bf93edd243c0102332d199aecb4a7411e65c8d27c3bc4737a8e152a",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0214.png",
+      "bytes": 9312920,
+      "sha256": "e633cbba1f4324af0bdf4b1bd53f63c9d369e0dd51d5706b573e95444be924cf",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0215.png",
+      "bytes": 9309501,
+      "sha256": "b6c5e376282be6982858bc5639a525af65e61ff6dda9e7a9ea0bd59d17762744",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0216.png",
+      "bytes": 9308730,
+      "sha256": "ca431a472928011def4527ec04ab99d424f47b3937ad622e7463c6d935815fd8",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0217.png",
+      "bytes": 9311458,
+      "sha256": "2e66fa3d908edf922c9079df6dcf5dca7dbd84fd5437905edb582229dae0b4bd",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0218.png",
+      "bytes": 9307905,
+      "sha256": "b3556b1ac9667cddb60936c18b32b5fd476f48ad4e27729ef88e4c8f385d0c5b",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0219.png",
+      "bytes": 9305327,
+      "sha256": "7e5a64889dd47a734eb5d002f47673facfef7a60b1fe34ab2bd5b87c535cb16b",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0220.png",
+      "bytes": 9304425,
+      "sha256": "8daddb6248d2f92f025ac4c3934d14efb4c221e966295a1562071f4dbcd53670",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0221.png",
+      "bytes": 9304440,
+      "sha256": "322eae3628559062f84f5bd876340581fecf1a9ac238027c71aa7c4855a93fed",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0222.png",
+      "bytes": 9308408,
+      "sha256": "433beea41f685c4cb83d076d88ad8ba7db8c2e6cc9c5fe5d01cc95b6a7309b2a",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0223.png",
+      "bytes": 9302725,
+      "sha256": "31c951375e38a1ef9a070163bd6c8369f53e46d35d7856ffac8c8b7d3279441c",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0224.png",
+      "bytes": 9303961,
+      "sha256": "1f1529ffe348687a4935fdc3ae6beee37a520d2b7479acf72cc9b50668c4d33e",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0225.png",
+      "bytes": 9305548,
+      "sha256": "adc121d32b4b7d6d74b94bdc0f43dbc75a2d6aa57c1fdc590b36b314df97cdee",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0226.png",
+      "bytes": 9303185,
+      "sha256": "c7627eb3907ce73af2d93a66aef70b32124159b75a9bf115567857ffe907f107",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0227.png",
+      "bytes": 9299347,
+      "sha256": "81798b46aa34f2542bdf0b896029c2a2626c3fc00f02fd68fcae80c118b09849",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0228.png",
+      "bytes": 9302498,
+      "sha256": "41658c1b249c0d85e0b085766497901a197055b622679a2563594db2cd4e40e5",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0229.png",
+      "bytes": 9301625,
+      "sha256": "270bc6babe8dc1c4ae74dbf279a700142c635e5c70109778c8fdc3d18d1f4dcc",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0230.png",
+      "bytes": 9297652,
+      "sha256": "d1bd20bfcca581e54cba8de712e674e20f822ed0e70613b0bfc7bb281b986789",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0231.png",
+      "bytes": 9299895,
+      "sha256": "47a48b564f933ad61b8547426bd1be93c98f23282b0fde230e5cc76d610f5cb7",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0232.png",
+      "bytes": 9301107,
+      "sha256": "6a8729e1b0993071b29a24ce84541b5cc667238da937ba75a8a11288f7c27a90",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0233.png",
+      "bytes": 9298080,
+      "sha256": "30c16368c1c0a0c16553eba91a906fe545e2289edcc4ca56073c1ba53d53e694",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0234.png",
+      "bytes": 9295265,
+      "sha256": "253ac5c694d3a8dc4c540c33bbf4258c75e7e0eb1ff829cd8ba578e1f27370c7",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0235.png",
+      "bytes": 9292520,
+      "sha256": "e9332b8a5b0b805f404737acc5f0c9f6da488a6104ec7a165e7407510bdd226f",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0236.png",
+      "bytes": 9287038,
+      "sha256": "4a248720814bcaf8a604b271fd170713a2b3674714a8a5b88ea2e61175a633e7",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0237.png",
+      "bytes": 9283703,
+      "sha256": "3a5acda75e73c6993661d879b683c51cfdf5f8872008f63540844b34dc80c487",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0238.png",
+      "bytes": 9283303,
+      "sha256": "56f017bab0e34b7f69285825c6f428211604a4d848f2024c6ffe13946d2182ce",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0239.png",
+      "bytes": 9279837,
+      "sha256": "8fe75df26fa090ec405a884276ca0cf8fb926b2f8108535a6a80dd22699e4e44",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0240.png",
+      "bytes": 9283501,
+      "sha256": "44bc9e80face809e0eaca767e82411d6ebc6c8b933dba43baca98e3939d18cab",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0241.png",
+      "bytes": 9287033,
+      "sha256": "0702f0ca5dfe82f92190f10a6dd525e4a33d66dd4c991a42727bc231dfdc0f66",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0242.png",
+      "bytes": 9288972,
+      "sha256": "1b6f1c6f9b74958ff07f33d5cb6673b01517c6db9b25d6fda0cf9aaf9caa53dd",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0243.png",
+      "bytes": 9288403,
+      "sha256": "d9a9977e4bb028316630038ebbc8fa1e535d48274a8127780959c03f38381e55",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH05/SH05_0244.png",
+      "bytes": 9288284,
+      "sha256": "7cbc0245a2470bf4c2db0f3b3b59b85cf093be4c3fda3295f593bba9eea58ca2",
+      "volume": "BB0972_06_SH05.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0245.png",
+      "bytes": 9292367,
+      "sha256": "b8aed6e72b258c1c315a98bb16774c09e76b93e09298f57be596661835707bed",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0246.png",
+      "bytes": 9288745,
+      "sha256": "be206215d43f75781bd27e23a1c0361b26d0e88d5dcb3e97f9dea1bec8ae508c",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0247.png",
+      "bytes": 9281359,
+      "sha256": "40af5f9d0eb89e287fa279fe59ad42bcfe5f55d3c12e7be5ab06e9faae2f8aea",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0248.png",
+      "bytes": 9279453,
+      "sha256": "e8d2b3e943c7223dee3c2541f1dfc4f614396e15e740ea526daebd24f88c7fd0",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0249.png",
+      "bytes": 9279573,
+      "sha256": "121c14462281b462456dcef738e5ea0f72f65ce7472d1292f5515769dfd73299",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0250.png",
+      "bytes": 9279788,
+      "sha256": "456a6a19185c9734352e7e29241fe96175d597b851a3f99676e063b5fc5e6525",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0251.png",
+      "bytes": 9279725,
+      "sha256": "dce2a683a4778ceb3a2f071191aeb399d9368a3a676662316fd059e851023757",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0252.png",
+      "bytes": 9284603,
+      "sha256": "d439f8654e00aa260393955ecffce3d4b935b2da35b2f3adb6b35826682421c6",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0253.png",
+      "bytes": 9286570,
+      "sha256": "e7eef328a773c6ba3a693cbcac482d17dd792e6573746cd70533b9483491f5ff",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0254.png",
+      "bytes": 9293586,
+      "sha256": "1946249facd1135aeed56a3b73b748760cd89c58c3d0d480cba1b74b846e33ff",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0255.png",
+      "bytes": 9299772,
+      "sha256": "464d19131ef69d65f6eadb3134895181143299944e3ef00f2b8d56686e220e8f",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0256.png",
+      "bytes": 9321117,
+      "sha256": "a9ed10512d3eee63418a0724adfd4bb2bab8db45111b02cd9e9ee9ac4c109d03",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0257.png",
+      "bytes": 9333683,
+      "sha256": "bcc72f6cb6edf21dd3f97d7fe7e3cfbf36f52e0e64377e2ce36a113f52bf2545",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0258.png",
+      "bytes": 9341709,
+      "sha256": "70f4e1570b7c1ab1adf7c95a414e18d56e1b24c5d88aa5006d74f3e0c5f77b14",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0259.png",
+      "bytes": 9347610,
+      "sha256": "d203e8065f8244f2dbd8bb9d516c6140f4c83e735385e4a6c902d072aac2d3cf",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0260.png",
+      "bytes": 9356536,
+      "sha256": "a7cb17204ba6d1b63093ca1c9fb78f24c2d267ef0bb41ee1fccbf8f34536344b",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0261.png",
+      "bytes": 9356683,
+      "sha256": "2b0b63e7b0c36806566140f0004c5289a1e76756438efcc2b5a3895b1cec65b1",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0262.png",
+      "bytes": 9364384,
+      "sha256": "49559262b5f89f2b85aee4483760a58baacfe8f277f8efc559518a8321c53447",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0263.png",
+      "bytes": 9361269,
+      "sha256": "4b616be855a20e807aa20964e441ea567bf9949ecabfa692e9b2ec6ffa4ddac0",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0264.png",
+      "bytes": 9363266,
+      "sha256": "129a18e0ec5828865d0d2ce115c711d35676adca95000dde1f6e8ce580401b78",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0265.png",
+      "bytes": 9371497,
+      "sha256": "a2d9d9871b7fa0dfb183b05900da6374eb44957432a2962c165ea6a0b8ea1d70",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0266.png",
+      "bytes": 9382272,
+      "sha256": "946f86419459c223328dbbfea17c14343a8b39ad11b20f689d8af334695c8238",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0267.png",
+      "bytes": 9381935,
+      "sha256": "2be38166d77f8d2de09e222b051c6e53b086b1e0fdf478a2594d1576c8e4f1c5",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0268.png",
+      "bytes": 9392040,
+      "sha256": "178adacf75cf87283f142f71e2a7f9f8be55d7719f622357b018de4d3847a285",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0269.png",
+      "bytes": 9388920,
+      "sha256": "8fa49a20f00efd19f944005a5f752a2f1a5257e97b4dab9bd5df4ceab75b1ccc",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0270.png",
+      "bytes": 9391921,
+      "sha256": "77d2c5f94a547f5f05c42c5cda2e9131149f9de848b08d0d9dc142031837c64c",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0271.png",
+      "bytes": 9400807,
+      "sha256": "30f3ba961a069036fe0becaeadb7e498333402a3eb55c851fb56dd4114a53755",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0272.png",
+      "bytes": 9398334,
+      "sha256": "362dc4db3eccbc8d79d8952310fb2ede1676390db2f06b0ac4e7c6602cba2040",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0273.png",
+      "bytes": 9399202,
+      "sha256": "8f9b27d1a77ee7e40ff557203b1fdc6f668bb792015c95419df8cec18cd1f15d",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0274.png",
+      "bytes": 9400920,
+      "sha256": "99544abf4141b71b02c4c1927ab6b3d32e956b74cd74e0c1dfe5d377f27c4189",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0275.png",
+      "bytes": 9392727,
+      "sha256": "ef644461a7c9a5feaa56614a4b548f355ae36aa847bf3fee908094a414f2df30",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0276.png",
+      "bytes": 9393002,
+      "sha256": "c4f7e04d7502902e14311e218c9ebe3e3df619877bcbfd723f2a1ad23a2128a8",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0277.png",
+      "bytes": 9387866,
+      "sha256": "a33b30cacb9d96afe29f9948c5f108021912cc584b767a5904f9d52dbcd29a65",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0278.png",
+      "bytes": 9386864,
+      "sha256": "ce0b8988ba646365be3132e91c619b42887ae7c31b7efbcc69b05fa74bbe4490",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0279.png",
+      "bytes": 9379412,
+      "sha256": "c1ea827835080975e4499f7f42ed5b3cca6b5bad9f7d36a5a0399c8df82c6451",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0280.png",
+      "bytes": 9382342,
+      "sha256": "d0cbf24d7fb95d93665902bcf1bff1a1fde608520edc7f1beb058a468b804da9",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0281.png",
+      "bytes": 9382783,
+      "sha256": "d3e47907a65a84805d7491b05e61fa9b0491e476ba13abe9827d75851c9a20dc",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0282.png",
+      "bytes": 9381569,
+      "sha256": "6a6ab9efbcaccebde8ce6bb9d0157c741a80d59838ff0cc6c8128eb07f9c0ef5",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0283.png",
+      "bytes": 9375118,
+      "sha256": "d0c8815f6d3c0b17e13feef32b44cb23c4a330647644064b4937a8417b72a77e",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0284.png",
+      "bytes": 9372862,
+      "sha256": "6442d52bfcf64b031956806f8864e54b0561bbcb5438a38bc11a93206dc4312d",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0285.png",
+      "bytes": 9372671,
+      "sha256": "6ac8bf6e219e6094ea3fef934e92694d75c1b3047a921181fa589bdaf04bc3c9",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0286.png",
+      "bytes": 9367848,
+      "sha256": "ba8de1ada488cc995cd11423968821c349bc2ea038d78f739c54b65f6585155f",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0287.png",
+      "bytes": 9373629,
+      "sha256": "49149bad085fcc4462c30b58118fb6ddd9f84f92e838217c7f6bc7685f18cd87",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0288.png",
+      "bytes": 9375958,
+      "sha256": "0fa050b7dd2e670c7aa2b40b243a22ddbca6a4b162b5a0458690d45c98ca11a5",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0289.png",
+      "bytes": 9380284,
+      "sha256": "b27cff957786dc2af1a6f5d8907fa3b21934e4af31a90a1352b7034d4beb6c31",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0290.png",
+      "bytes": 9383838,
+      "sha256": "42a9c69da4ed3fbc6f5bbac5a2516abb1daf5452ee6ff25d5d43953a61f92357",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0291.png",
+      "bytes": 9385702,
+      "sha256": "62e9f57bc580520afc2155d1377a0821805c0f9fb624b8591c27f7a9d623989b",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH06/SH06_0292.png",
+      "bytes": 9384350,
+      "sha256": "2cc3a1e44244a904083109b7b74555f4cfef0ae928e224723797287482dafd66",
+      "volume": "BB0972_07_SH06.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0293.png",
+      "bytes": 9257466,
+      "sha256": "95207c784fc5052b056abe25e4ee5d00e8f000e7abf3c36e50bf6188360c3f22",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0294.png",
+      "bytes": 9262293,
+      "sha256": "9f8e6b6907fe3f9122fe64b85653eec1947e0b9081f5ad1d0bc02b51bf7663f5",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0295.png",
+      "bytes": 9255393,
+      "sha256": "fa71f6b12266636ec1354e5410f3a9929fb76ccfdd4aa145b181a503f367f09d",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0296.png",
+      "bytes": 9239508,
+      "sha256": "02fb8d4e7bd72395e8714ea263876de9114b4e239561fca46c79fd62c2a8bb4e",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0297.png",
+      "bytes": 9231341,
+      "sha256": "b837e36b1cbe28355c6f8834de845ca4ab9126cc28c15a0c24157bdd6cdfe2a1",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0298.png",
+      "bytes": 9235652,
+      "sha256": "d429f21402c07fe0a95b1044b57de1de3c6efba0563388480a91b8d9f4404004",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0299.png",
+      "bytes": 9235737,
+      "sha256": "408d23dc1b7e7904a7c69daffefc1422319080831950e782d40a29b61e6bff42",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0300.png",
+      "bytes": 9246365,
+      "sha256": "aadfb716518c3f50c1f34e064813a6ad0d98d294c9f54a8499dc9542c068dff4",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0301.png",
+      "bytes": 9256454,
+      "sha256": "d49f06934b0b41f8530d68841811283641a9e012ab28adf3bdd0e108258e34ed",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0302.png",
+      "bytes": 9254418,
+      "sha256": "e8ecb37a739c3f48be1cb51146c128a930b7d92a69ae2969ad7a20ff2d2af51f",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0303.png",
+      "bytes": 9267509,
+      "sha256": "e171e336e4355ee88c602d4e35955e271de3a5f08e3874722df76157f636faff",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0304.png",
+      "bytes": 9266268,
+      "sha256": "f9dba3306e5144ed10c23833a53784e9f5c2f45c49369a4582ec2966fa7fc471",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0305.png",
+      "bytes": 9272538,
+      "sha256": "dd931b473e188b90ffbf3d828859b096fe1e8e2fa639dfc6cd8f73ca05beceb1",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0306.png",
+      "bytes": 9273391,
+      "sha256": "897f6ad93b60e36f3a0b4ef105ccfe12fb967a3361ec1e9cd2c4de65530bb676",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0307.png",
+      "bytes": 9272688,
+      "sha256": "ffb141237731946ddd62328c029474b0bf255ffe9b0ffb09883daf8ef6a73112",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0308.png",
+      "bytes": 9268187,
+      "sha256": "ed19335596fecf55acef2c6eb19d35d2c034e923aabc2b13eeaf0e2e2dd14e96",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0309.png",
+      "bytes": 9269062,
+      "sha256": "71714a7997ba9672c1921391f5faa4a5e8a2caf3ab4caabf6db6f39f68efd9c6",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0310.png",
+      "bytes": 9270302,
+      "sha256": "ee3d624925a2c532a81c4935f8dafe9805af3cda7f4e9ebabf1e616e877bfd70",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0311.png",
+      "bytes": 9266829,
+      "sha256": "aed4f9f22ad5c4e8df53b07ed0532d5fb3ef85e4f2fa2f9d71d4472494ade9c8",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0312.png",
+      "bytes": 9263410,
+      "sha256": "793e1b39966669a0ac8af998c21608e3a1a70d852ebe94eb73ef9300e809cbab",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0313.png",
+      "bytes": 9263591,
+      "sha256": "308908bfb6baa2f95ea752e626ad5535fe3cf72ed6cf6c6756736a50b2c2cde6",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0314.png",
+      "bytes": 9259822,
+      "sha256": "f9bdcbad0706e9fd1150dd0f0ec3f2121564b3fc175b7717f3685fed541dd8e0",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0315.png",
+      "bytes": 9256590,
+      "sha256": "4950aba8e431378fba9eca46a62d0deb3fc3b0325b338a12c3bc6ea4420a1a51",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0316.png",
+      "bytes": 9251745,
+      "sha256": "d1f69966fb372e0e671708610313f73551685f84b46b89b533aeb3205e8a65d8",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0317.png",
+      "bytes": 9251598,
+      "sha256": "a672ea2345b6cef30ea33ae5c60336a5eb4684280bfaa1b83832ff63cf966db1",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0318.png",
+      "bytes": 9250763,
+      "sha256": "8018ceffa63bfee78e529992f10431a0e874ef63179a06032350696825cb06b0",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0319.png",
+      "bytes": 9262360,
+      "sha256": "b93f2e333892555081b3557452a1066d6d72667844b75077e541eb1e28bcffb5",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0320.png",
+      "bytes": 9267699,
+      "sha256": "d22a51fca246b497e86754460570881bb60d6d992b7b9cc83929ba8dae87de36",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0321.png",
+      "bytes": 9280275,
+      "sha256": "93715e667806c3c8ee4da2d5ebb1f102b362bb6ed5d23e79ae0cf3841ca6d89e",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0322.png",
+      "bytes": 9287919,
+      "sha256": "553140cfffc5377b820946bbd1ede2b9972bdb7fd26cf7ce077f53098fbfdc37",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0323.png",
+      "bytes": 9286150,
+      "sha256": "1baaa2e4a820af23d9e55359e2d0448cbc8e433e5d2f8e76094375443f187ecd",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0324.png",
+      "bytes": 9290115,
+      "sha256": "8485befd6e8a89f668fd9bfa9affaec3a158d2e618ee808a9a5a866cc2e733da",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0325.png",
+      "bytes": 9301441,
+      "sha256": "b01e90b90281c2b534aa29ea31e853415e6dd63afed1535bef57467450993c4e",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0326.png",
+      "bytes": 9309530,
+      "sha256": "9cfffdd17d2a2c9f3688988aabdaa589eb2450028a5141b3301d28a175144679",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0327.png",
+      "bytes": 9308841,
+      "sha256": "57d6cea8503587415531bd072fc22a968138ccfa53b2812f58af43da5ee28dbe",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0328.png",
+      "bytes": 9309264,
+      "sha256": "d9dfbb75b1372d9806a61f8ad5b715f44076c090a9af3fd54a20119131aa52fe",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0329.png",
+      "bytes": 9308703,
+      "sha256": "93ed97231044de2c28dd5aa0c1445ec9d7a50c534612a1be65da960f64337795",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0330.png",
+      "bytes": 9306797,
+      "sha256": "de15f0fc651ee9da15c703d75b961bf3f265f678864cff91fc4a9e846c7a366f",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0331.png",
+      "bytes": 9302976,
+      "sha256": "65775a28d8c3879b127540e1e2e779be135ef49c09e9ea97861d81c28f1990b8",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0332.png",
+      "bytes": 9304503,
+      "sha256": "12f72581b5df659cb2418031a9d7cfe6baf7fc66fe550734d6846475f30413f1",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0333.png",
+      "bytes": 9304353,
+      "sha256": "3d4e0e9e1598224c254b61df4af019499bdab771f65aefeaf8cfe98fcd800478",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0334.png",
+      "bytes": 9304193,
+      "sha256": "04876a6597252581171b9cbf6f1f447b5667b0f0adb5dc25209ac90fe0a2fc73",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0335.png",
+      "bytes": 9301956,
+      "sha256": "85c49d0cff0c9c19f3a676d1c5fa047bb6a28fe05b3bd7a50a7e9b4457ed4c5a",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "04_render/SH07/SH07_0336.png",
+      "bytes": 9298920,
+      "sha256": "753404e66838a4cb873d46602d6965caa286bbebe9ce897c6d5f7d8ebfc05dbc",
+      "volume": "BB0972_08_SH07.zip",
+      "source": "Blender Cycles / 16-bit RGB frame",
+      "rights": "R1"
+    },
+    {
+      "path": "05_edit/TIMELINE.txt",
+      "bytes": 960,
+      "sha256": "da9cc53f82c9fab5add910d4f913129ff90a7a478ce62682bdb324740dfd22ff",
+      "volume": "BB0972_01_Project.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "06_audio/README.txt",
+      "bytes": 113,
+      "sha256": "eb48fc51a5749ff4d6663475b207ac53937b57102312e52098222b4394e3ce72",
+      "volume": "BB0972_01_Project.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "07_output/ScarfTug_BB0972_1080p24.mp4",
+      "bytes": 20142886,
+      "sha256": "fff797538acf14d38125c79d6857e2ce45c820b467ff7dee882c73761ea97690",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/Action_check.jpg",
+      "bytes": 1041645,
+      "sha256": "f16c1efc314adabe10dd8cd153b94eec295e5557d6507c28412a0bdc9b9686c0",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/CHECK_ZH.txt",
+      "bytes": 2349,
+      "sha256": "10b22e5e85a7b0d051c8dfdd532eb3619ed0bac0092eb7ab8bb97b632022aebf",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/Contact_21.jpg",
+      "bytes": 2787572,
+      "sha256": "83c7d5c7eb203f18bfe665e305b43b235f85f18417db56209270db62aed1e15c",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/Frame_trace.csv",
+      "bytes": 51057,
+      "sha256": "c77185945a86913b720b2be82f72b69694545a0c14717c85ad22b44a67529897",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/Render_compare.csv",
+      "bytes": 703,
+      "sha256": "bce41f1986be27817a33ccedd85720504943f9952cad43c3f19862ef924dbdbb",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH01_reopen.jpg",
+      "bytes": 937105,
+      "sha256": "4e5b3a545dd19da9d68b9e97e819c177b368fdeb5cb5b7822efa02b163b80e4e",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH01_review.mp4",
+      "bytes": 361178,
+      "sha256": "d353f5e7d2a89075f022eaa8eeb7661e1ddb598727ada1c995a2db12d7992d7f",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH02_reopen.jpg",
+      "bytes": 944517,
+      "sha256": "217558397045f265bc9e322d78af722c7d4827edddebaf0c1c4695157b11baf2",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH02_review.mp4",
+      "bytes": 315894,
+      "sha256": "ca30e26213effaf1aaeb4d3467a7bec0bf9ce308797f4f0585a471aaa5f4ae4c",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH03_reopen.jpg",
+      "bytes": 1003183,
+      "sha256": "7b3cb68ae299f92c9976900911daa13c63867f52167cc176a51d40eb80d3c850",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH03_review.mp4",
+      "bytes": 308160,
+      "sha256": "aee5d95a1ad468c02a8c56831ca7b793f98ff8f53fb93d25f9f13b2207d7a3c1",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH04_reopen.jpg",
+      "bytes": 968439,
+      "sha256": "51a41457642d82cff4bfdf3489d49a0400a567b087e033140dbf4c368624acea",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH04_review.mp4",
+      "bytes": 314175,
+      "sha256": "062003bb88a998dc96b164a3d59e4d7ad6e6b5042d335a8739ace01584b94e5f",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH05_reopen.jpg",
+      "bytes": 1027563,
+      "sha256": "4f098bf4be30060dbaa61be40c6b7a06f37c8997e15a7a40271f14edb4cd1eb9",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH05_review.mp4",
+      "bytes": 330088,
+      "sha256": "64e4b35b16159ba688dafa10d10a72a2beb3bfbc914d3473e86e56196a07c1ff",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH06_reopen.jpg",
+      "bytes": 976765,
+      "sha256": "09d7810b68a61f1aaff350a30f0c7618eb6c1af59df77b7dcbc6c21552ed7e48",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH06_review.mp4",
+      "bytes": 352166,
+      "sha256": "61db21f12bf1c8a49be3ae8a59013fd7dad978b566db22472092dec79b789c6c",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH07_reopen.jpg",
+      "bytes": 1001973,
+      "sha256": "19411d49716fa76c385b3fce70079da11efee7823c3a704f6f46ec78092f1c1e",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Reference panel from delivered frames and project verification",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/SH07_review.mp4",
+      "bytes": 296024,
+      "sha256": "817bd07217446cfb6ac94938a7660f474147a3c73fd355d64d5535f2bbe9f96d",
+      "volume": "BB0972_09_Review.zip",
+      "source": "H.264 encode of the supplied RGB16 sequence, no audio",
+      "rights": "R1"
+    },
+    {
+      "path": "08_preview/Verification.json",
+      "bytes": 7716,
+      "sha256": "891084e763383f637c535e1bfb3f5c3dda8747ff10dd7ac7bc3509e433b647a7",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "BOM.csv",
+      "bytes": 1118,
+      "sha256": "fb6051fcc8aa52e31e8a1237b4f32e87f997f182f638c4904871aa7dfa3c52db",
+      "volume": "BB0972_01_Project.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "README_ZH.txt",
+      "bytes": 1272,
+      "sha256": "de1f0031692a82f817c778e36f9fb1226e5781779f58a2525f63d05ebfe3760f",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "RIGHTS_ZH.txt",
+      "bytes": 2657,
+      "sha256": "e279d31f225afb5d18b7c76d4573913b48737c4e09232cddfab4fb96f2589188",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    },
+    {
+      "path": "shotlist.csv",
+      "bytes": 2297,
+      "sha256": "8a612cc4222e47d0f14cc17cfd01e70abdba5dde6534f52926818c5e113d8d6b",
+      "volume": "BB0972_09_Review.zip",
+      "source": "Production records and delivery documentation",
+      "rights": "R1"
+    }
+  ]
+}

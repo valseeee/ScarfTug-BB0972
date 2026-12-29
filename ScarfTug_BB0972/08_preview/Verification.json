@@ -1,0 +1,344 @@
+{
+  "project_hash": "5583b27a0fb02a99f44e3127f9bb3acf9cf2cc44bf526852dc916ebeade27bda",
+  "version": "4.5.17 LTS",
+  "factory_startup": true,
+  "autoexec": false,
+  "unpacked_external_files": [],
+  "libraries": 0,
+  "external_fonts": 0,
+  "rigid_bodies": 0,
+  "external_footage": 0,
+  "simulation_modifiers": 0,
+  "auto_scripts": 0,
+  "scene_count": 1,
+  "objects": 1097,
+  "materials": 116,
+  "curves": 132,
+  "mesh_objects": 827,
+  "edit_rigs": {
+    "RC_Rig": 60,
+    "HM_Rig": 33,
+    "SC_RIG · 49 pinned sections": 49
+  },
+  "camera_marks": [
+    [
+      "SH01",
+      1,
+      "SH01_Camera"
+    ],
+    [
+      "SH02",
+      49,
+      "SH02_Camera"
+    ],
+    [
+      "SH03",
+      89,
+      "SH03_Camera"
+    ],
+    [
+      "SH04",
+      141,
+      "SH04_Camera"
+    ],
+    [
+      "SH05",
+      193,
+      "SH05_Camera"
+    ],
+    [
+      "SH06",
+      245,
+      "SH06_Camera"
+    ],
+    [
+      "SH07",
+      293,
+      "SH07_Camera"
+    ]
+  ],
+  "colour": {
+    "display": "sRGB",
+    "transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.35,
+    "gamma": 1.0
+  },
+  "render": {
+    "engine": "CYCLES",
+    "device": "GPU",
+    "samples_max": 32,
+    "adaptive": true,
+    "noise_threshold": 0.027,
+    "seed": 6081,
+    "bounces": 4,
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising_use_gpu": true,
+    "output": "//../04_render/SH01/SH01_####",
+    "file_format": "PNG",
+    "depth": "16",
+    "fps": 24,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "compression_percent": 15
+  },
+  "checkpoints": {
+    "140": {
+      "x_post_m": -0.125,
+      "screen_dx_px": -39.25,
+      "dip_m": 0.029
+    },
+    "192": {
+      "x_post_m": 0.125,
+      "screen_dx_px": 65.14,
+      "dip_m": 0.029
+    },
+    "244": {
+      "x_post_m": -0.14,
+      "screen_dx_px": -69.07,
+      "dip_m": 0.023
+    },
+    "280": {
+      "x_post_m": -0.205,
+      "screen_dx_px": -245.82,
+      "dip_m": 0.201762
+    },
+    "336": {
+      "x_post_m": 0.0,
+      "screen_dx_px": 2.89,
+      "dip_m": 0.035
+    }
+  },
+  "series_max": {
+    "RC_Paw.N_to_control_m": 0,
+    "RC_Paw.F_to_control_m": 0,
+    "Hand.F_to_control_m": 0,
+    "Hand.N_to_control_m": 0,
+    "RC_Bite_to_control_m": 0,
+    "jaw_max_step_m": 0.059471113732257934,
+    "palm_max_step_m": 0.019834001649774384,
+    "stripe_max_step_m": 0.052046501912100925,
+    "near_hand_to_grip_m": 1.3657139822709083e-07,
+    "jaw_to_grip_m": 0
+  },
+  "edit_proof": {
+    "frame": 192,
+    "hand_command_m": [
+      0.024000000208616257,
+      -0.00800000037997961,
+      0.01600000075995922
+    ],
+    "ribbon_response_m": [
+      0.02399998903274536,
+      -0.007999956607818604,
+      0.015999972820281982
+    ],
+    "pose_bone": "HM_Rig / Hand.N",
+    "bone_local_rotation_radians": 0.16,
+    "palm_mesh_origin_change_m": 0.007236615980707212,
+    "camera_move_m": 0.024999976437527757,
+    "restored": true,
+    "saved_over_source": false
+  },
+  "review_panels": [
+    {
+      "shot": "SH01",
+      "frame": 1,
+      "mean_absolute_16bit": 5.8307,
+      "max_absolute_16bit": 217,
+      "rmse_16bit": 14.83431
+    },
+    {
+      "shot": "SH01",
+      "frame": 24,
+      "mean_absolute_16bit": 5.9017,
+      "max_absolute_16bit": 211,
+      "rmse_16bit": 14.95747
+    },
+    {
+      "shot": "SH01",
+      "frame": 48,
+      "mean_absolute_16bit": 5.79972,
+      "max_absolute_16bit": 212,
+      "rmse_16bit": 15.42012
+    },
+    {
+      "shot": "SH02",
+      "frame": 49,
+      "mean_absolute_16bit": 6.08251,
+      "max_absolute_16bit": 210,
+      "rmse_16bit": 15.6142
+    },
+    {
+      "shot": "SH02",
+      "frame": 68,
+      "mean_absolute_16bit": 5.97559,
+      "max_absolute_16bit": 229,
+      "rmse_16bit": 15.07962
+    },
+    {
+      "shot": "SH02",
+      "frame": 88,
+      "mean_absolute_16bit": 6.09236,
+      "max_absolute_16bit": 253,
+      "rmse_16bit": 15.42761
+    },
+    {
+      "shot": "SH03",
+      "frame": 89,
+      "mean_absolute_16bit": 5.62515,
+      "max_absolute_16bit": 202,
+      "rmse_16bit": 14.59481
+    },
+    {
+      "shot": "SH03",
+      "frame": 114,
+      "mean_absolute_16bit": 5.72267,
+      "max_absolute_16bit": 250,
+      "rmse_16bit": 14.71767
+    },
+    {
+      "shot": "SH03",
+      "frame": 140,
+      "mean_absolute_16bit": 5.74984,
+      "max_absolute_16bit": 212,
+      "rmse_16bit": 14.73827
+    },
+    {
+      "shot": "SH04",
+      "frame": 141,
+      "mean_absolute_16bit": 5.36635,
+      "max_absolute_16bit": 212,
+      "rmse_16bit": 14.22901
+    },
+    {
+      "shot": "SH04",
+      "frame": 166,
+      "mean_absolute_16bit": 5.42241,
+      "max_absolute_16bit": 211,
+      "rmse_16bit": 14.29974
+    },
+    {
+      "shot": "SH04",
+      "frame": 192,
+      "mean_absolute_16bit": 5.52423,
+      "max_absolute_16bit": 211,
+      "rmse_16bit": 14.49332
+    },
+    {
+      "shot": "SH05",
+      "frame": 193,
+      "mean_absolute_16bit": 5.78498,
+      "max_absolute_16bit": 243,
+      "rmse_16bit": 14.69763
+    },
+    {
+      "shot": "SH05",
+      "frame": 218,
+      "mean_absolute_16bit": 5.81951,
+      "max_absolute_16bit": 206,
+      "rmse_16bit": 14.63943
+    },
+    {
+      "shot": "SH05",
+      "frame": 244,
+      "mean_absolute_16bit": 5.84431,
+      "max_absolute_16bit": 238,
+      "rmse_16bit": 14.65955
+    },
+    {
+      "shot": "SH06",
+      "frame": 245,
+      "mean_absolute_16bit": 6.24265,
+      "max_absolute_16bit": 217,
+      "rmse_16bit": 15.20869
+    },
+    {
+      "shot": "SH06",
+      "frame": 268,
+      "mean_absolute_16bit": 6.21417,
+      "max_absolute_16bit": 233,
+      "rmse_16bit": 15.28931
+    },
+    {
+      "shot": "SH06",
+      "frame": 292,
+      "mean_absolute_16bit": 6.15358,
+      "max_absolute_16bit": 210,
+      "rmse_16bit": 15.56926
+    },
+    {
+      "shot": "SH07",
+      "frame": 293,
+      "mean_absolute_16bit": 5.89033,
+      "max_absolute_16bit": 218,
+      "rmse_16bit": 15.0357
+    },
+    {
+      "shot": "SH07",
+      "frame": 314,
+      "mean_absolute_16bit": 5.74577,
+      "max_absolute_16bit": 218,
+      "rmse_16bit": 14.67591
+    },
+    {
+      "shot": "SH07",
+      "frame": 336,
+      "mean_absolute_16bit": 5.7669,
+      "max_absolute_16bit": 210,
+      "rmse_16bit": 14.72654
+    }
+  ],
+  "decoded_movies": [
+    {
+      "movie": "ScarfTug_BB0972_1080p24.mp4",
+      "count": 336,
+      "mean_display_error_8bit": 1.8875,
+      "max_frame_mean_8bit": 2.1066
+    },
+    {
+      "movie": "SH01_review.mp4",
+      "count": 48,
+      "mean_display_error_8bit": 2.5981,
+      "max_frame_mean_8bit": 2.8475
+    },
+    {
+      "movie": "SH02_review.mp4",
+      "count": 40,
+      "mean_display_error_8bit": 2.5065,
+      "max_frame_mean_8bit": 2.8395
+    },
+    {
+      "movie": "SH03_review.mp4",
+      "count": 52,
+      "mean_display_error_8bit": 2.5897,
+      "max_frame_mean_8bit": 2.7635
+    },
+    {
+      "movie": "SH04_review.mp4",
+      "count": 52,
+      "mean_display_error_8bit": 2.6369,
+      "max_frame_mean_8bit": 2.8759
+    },
+    {
+      "movie": "SH05_review.mp4",
+      "count": 52,
+      "mean_display_error_8bit": 2.6827,
+      "max_frame_mean_8bit": 2.8635
+    },
+    {
+      "movie": "SH06_review.mp4",
+      "count": 48,
+      "mean_display_error_8bit": 2.4974,
+      "max_frame_mean_8bit": 2.7628
+    },
+    {
+      "movie": "SH07_review.mp4",
+      "count": 44,
+      "mean_display_error_8bit": 2.6181,
+      "max_frame_mean_8bit": 2.8024
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿围巾拔河　|　剪辑与重新渲染
+
+合成保留在源工程中。Render Layers 的 Image 直连 Composite，画面不叠字，不加水印。
+成片按全局帧号升序直接拼接，24 fps，硬切，不变速，不插帧。全部相机位于同一时间轴。
+未使用外部后期工程。再次输出时，按下表设置帧范围和目录，再使用“渲染动画”。
+请在副本中操作或更换输出目录，以免覆盖已经核对过的随包帧。
+
+SH01　F001 – F048　SH01_Camera　//../04_render/SH01/SH01_####
+SH02　F049 – F088　SH02_Camera　//../04_render/SH02/SH02_####
+SH03　F089 – F140　SH03_Camera　//../04_render/SH03/SH03_####
+SH04　F141 – F192　SH04_Camera　//../04_render/SH04/SH04_####
+SH05　F193 – F244　SH05_Camera　//../04_render/SH05/SH05_####
+SH06　F245 – F292　SH06_Camera　//../04_render/SH06/SH06_####
+SH07　F293 – F336　SH07_Camera　//../04_render/SH07/SH07_####
